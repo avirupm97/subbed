@@ -23,6 +23,8 @@
 .sans{font-family:'Geist',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
 .clamp2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .clamp3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#desk{--app-max-width:1480px}
+#desk .app-shell{width:100%;max-width:var(--app-max-width);margin-inline:auto}
 #desk .row .poster{transition:filter .2s ease}
 #desk .row:hover .poster{filter:brightness(.96)}
 .play{transition:opacity .25s ease}
@@ -66,6 +68,7 @@
 </div>
 <!-- Header -->
 <header class="sticky top-0 z-30 h-16 flex items-center border-b border-[#333333]/10 bg-[#F6F5F1]" data-kid="1-1-2" data-name="sticky header bar">
+<div class="app-shell h-full flex items-center" data-name="header width container">
 <div class="w-[224px] pl-6 flex items-center" data-kid="1-1-2-1" data-name="logo container">
 <span class="serif text-[28px] font-semibold tracking-[-0.02em]" data-kid="1-1-2-1-1" data-name="site brand wordmark">Subbed</span>
 </div>
@@ -81,8 +84,9 @@
 <img alt="Your account" class="w-9 h-9 rounded-full object-cover" data-kid="1-1-2-2-2-2" data-name="user account avatar" decoding="async" loading="lazy" src="https://i.pravatar.cc/72?u=avirup-m"/>
 </div>
 </div>
+</div>
 </header>
-<div class="flex" data-kid="1-1-3" data-name="page body layout">
+<div class="app-shell flex" data-kid="1-1-3" data-name="page body layout">
 <!-- Sidebar -->
 <aside class="w-[224px] shrink-0 p-5" data-kid="1-1-3-1" data-name="sidebar navigation">
 <nav aria-label="Main" class="flex flex-col gap-2" data-kid="1-1-3-1-1" data-name="main navigation menu">
