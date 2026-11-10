@@ -1,0 +1,8 @@
+# Local tooling
+.kombai/
+.netlify/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
